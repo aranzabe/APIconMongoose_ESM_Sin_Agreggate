@@ -1,0 +1,76 @@
+[{
+  "_id": {
+    "$oid": "679a5f7f3632160d762b4e17"
+  },
+  "id": 1,
+  "nombre": "Álvaro",
+  "edad": 18,
+  "comentarios": [
+    {
+      "comment": "Comentario desde código",
+      "likes": 0,
+      "timestamp": {
+        "$date": "2025-01-29T17:05:44.566Z"
+      }
+    },
+    {
+      "comment": "Otro comentario desde código",
+      "likes": 0,
+      "timestamp": {
+        "$date": "2025-01-29T17:06:31.198Z"
+      }
+    }
+  ]
+},
+{
+  "_id": {
+    "$oid": "679a5fd23632160d762b4e1d"
+  },
+  "id": 2,
+  "nombre": "Alfredo",
+  "edad": 26,
+  "comentarios": [
+    {
+      "comment": "Se ha quedao buena tarde",
+      "likes": 0,
+      "timestamp": {
+        "$date": "2025-01-29T17:07:19.364Z"
+      }
+    },
+    {
+      "comment": "Ya se sabe, mañanitas de niebla...",
+      "likes": 0,
+      "timestamp": {
+        "$date": "2025-01-29T17:08:04.820Z"
+      }
+    },
+    {
+      "comment": "...tardecitas de Mongo",
+      "likes": 0,
+      "timestamp": {
+        "$date": "2025-01-29T17:40:08.539Z"
+      }
+    },
+    {
+      "comment": "...tardecitas de Mongo",
+      "likes": 0,
+      "timestamp": {
+        "$date": "2025-02-05T18:01:07.629Z"
+      }
+    },
+    {
+      "comment": "...tardecitas de Mongo",
+      "likes": 0,
+      "timestamp": {
+        "$date": "2025-02-05T18:01:11.613Z"
+      }
+    },
+    {
+      "comment": "...tardecitas de MySQL",
+      "likes": 0,
+      "timestamp": {
+        "$date": "2025-02-05T18:03:05.401Z"
+      }
+    }
+  ]
+}]
